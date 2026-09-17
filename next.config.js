@@ -5,8 +5,6 @@ const nextConfig = {
   images: {
     unoptimized: true
   },
-  basePath: '/KaryonLabs',
-  assetPrefix: '/KaryonLabs/',
   distDir: 'out'
 }
 
