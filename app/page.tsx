@@ -20,30 +20,20 @@ const ventures = [
     cta: "Visit Newgen",
   },
   {
-    name: "Karyon AI Labs",
-    tag: "FREE AI & DEV TOOLS",
+    name: "Karyon AI Labs Reviews",
+    tag: "INSTAGRAM REVIEWS",
     status: "LIVE",
-    desc: "Replace paid AI and cloud bills with free open-source tools. Daily reels, honest free-tier limits, ₹0 fixes.",
+    desc: "Our Instagram review venture — honest reviews of free AI & dev tools that replace paid bills, with step-by-step guides under Reviews.",
     url: "https://www.instagram.com/karyonailabs/",
-    cta: "Watch on Instagram",
+    cta: "Watch the reviews",
   },
 ];
 
-const guides = [
-  {
-    name: "Karyon Guides",
-    lang: "ENGLISH · ALL GUIDES",
-    desc: "Every guide in one place — free-tier limits, $0 replacements and step-by-step setup, all in English.",
-    url: "https://guides.karyonailabs.org",
-    cta: "Open the guides",
-  },
-];
 
 function Header() {
   const [open, setOpen] = useState(false);
   const links = [
     ["Ventures", "#ventures"],
-    ["Guides", "#guides"],
     ["About", "#about"],
   ] as const;
   return (
@@ -62,12 +52,6 @@ function Header() {
               {label}
             </a>
           ))}
-          <a
-            href="https://guides.karyonailabs.org"
-            className="rounded bg-lime-400 px-4 py-2 font-mono text-sm font-bold text-black transition-transform hover:-translate-y-0.5"
-          >
-            GUIDES
-          </a>
         </nav>
         <button
           type="button"
@@ -91,12 +75,6 @@ function Header() {
               {label}
             </a>
           ))}
-          <a
-            href="https://guides.karyonailabs.org"
-            className="mt-2 block rounded bg-lime-400 px-4 py-3 text-center font-mono text-sm font-bold text-black"
-          >
-            GUIDES
-          </a>
         </nav>
       )}
     </header>
@@ -141,15 +119,12 @@ export default function Home() {
               WE BUILD <span className="text-lime-400">DIGITAL</span> PRODUCTS
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-400 sm:text-xl">
-              One umbrella, independent ventures — ClipVault for clipping, Newgen for esports,
-              and Karyon AI Labs guides that replace paid AI &amp; cloud bills with free tools.
+              Karyon AI Labs sits at the top — one umbrella over independent ventures:
+              ClipVault for clipping, Newgen for esports, and Karyon AI Labs Reviews on Instagram.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a href="#ventures" className="rounded bg-lime-400 px-6 py-3.5 text-center font-mono text-sm font-bold text-black transition-transform hover:-translate-y-0.5">
                 EXPLORE VENTURES
-              </a>
-              <a href="#guides" className="rounded border border-white/25 px-6 py-3.5 text-center font-mono text-sm font-bold text-white transition-colors hover:border-lime-400 hover:text-lime-300">
-                READ THE GUIDES
               </a>
             </div>
           </div>
@@ -161,40 +136,11 @@ export default function Home() {
               OUR <span className="text-lime-400">VENTURES</span>
             </h2>
             <p className="mt-3 max-w-2xl text-zinc-400">
-              Each venture runs on its own domain, under the Karyon AI Labs umbrella.
+              Karyon AI Labs is the top umbrella. Each venture below runs under it, on its own domain or channel.
             </p>
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {ventures.map((v) => (
                 <Card key={v.name} v={v} />
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section id="guides" className="scroll-mt-20 border-y border-white/10 bg-zinc-950 px-4 py-16 sm:px-6">
-          <div className="mx-auto max-w-6xl">
-            <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-              KARYON <span className="text-lime-400">GUIDES</span>
-            </h2>
-            <p className="mt-3 max-w-2xl text-zinc-400">
-              All our guides in one place, in English —{" "}
-              <a href="https://guides.karyonailabs.org" className="font-semibold text-lime-300 underline underline-offset-4">
-                guides.karyonailabs.org
-              </a>
-            </p>
-            <div className="mt-10 grid gap-5 md:max-w-xl">
-              {guides.map((g) => (
-                <article key={g.name} className="flex flex-col rounded-xl border border-white/10 bg-black p-6 transition-colors hover:border-lime-400/60">
-                  <p className="mb-4 font-mono text-[11px] font-bold tracking-widest text-lime-400">{g.lang}</p>
-                  <h3 className="mb-2 text-xl font-bold text-white">{g.name}</h3>
-                  <p className="mb-6 flex-1 leading-relaxed text-zinc-400">{g.desc}</p>
-                  <a
-                    href={g.url}
-                    className="rounded bg-lime-400 px-4 py-3 text-center font-mono text-sm font-bold text-black transition-transform hover:-translate-y-0.5"
-                  >
-                    {g.cta} ↗
-                  </a>
-                </article>
               ))}
             </div>
           </div>
@@ -206,8 +152,10 @@ export default function Home() {
               ABOUT <span className="text-lime-400">KARYON</span>
             </h2>
             <p className="mt-4 max-w-3xl text-lg leading-relaxed text-zinc-400">
-              Karyon AI Labs is an independent studio. We build in public, ship fast, and keep
-              every venture honest — real free-tier limits, real prices, no fake numbers.
+              Karyon AI Labs is the umbrella at the top. Under it: ClipVault, Newgen Esports,
+              and Karyon AI Labs Reviews — our Instagram page where we review free AI &amp; dev tools.
+              We build in public, ship fast, and keep every venture honest — real free-tier limits,
+              real prices, no fake numbers.
             </p>
           </div>
         </section>
@@ -218,7 +166,7 @@ export default function Home() {
           <div>
             <p className="font-mono text-sm font-bold">KARYON AI LABS</p>
             <p className="mt-3 text-sm leading-relaxed text-zinc-500">
-              Building digital products under one umbrella — clipping, esports and free AI tools.
+              The top umbrella — ClipVault, Newgen Esports and Karyon AI Labs Reviews work under Karyon AI Labs.
             </p>
           </div>
           <nav aria-label="Ventures">
@@ -226,7 +174,7 @@ export default function Home() {
             <ul className="space-y-2.5 text-sm">
               <li><a className="text-zinc-400 hover:text-white" href="https://clipvaultclippings.com" target="_blank" rel="noreferrer">ClipVault</a></li>
               <li><a className="text-zinc-400 hover:text-white" href="https://newgen.page" target="_blank" rel="noreferrer">Newgen Esports</a></li>
-              <li><a className="text-zinc-400 hover:text-white" href="https://guides.karyonailabs.org">Karyon Guides</a></li>
+              <li><a className="text-zinc-400 hover:text-white" href="https://www.instagram.com/karyonailabs/" target="_blank" rel="noreferrer">Karyon AI Labs Reviews</a></li>
             </ul>
           </nav>
           <nav aria-label="Connect">
