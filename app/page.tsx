@@ -33,7 +33,7 @@ const guides = [
   {
     name: "Karyon Guides",
     lang: "ENGLISH · ALL GUIDES",
-    desc: "Every guide in one place — free-tier limits, $0 replacements and step-by-step setup, all in English.",
+    desc: "Step-by-step guides in English — free-tier limits, $0 replacements and setup. The videos are on our Hinglish channel @karyonailabs; English-channel videos are being added gradually, so some guides may not have an English video yet.",
     url: "https://guides.karyonailabs.org",
     cta: "Open the guides",
   },
@@ -177,7 +177,7 @@ export default function Home() {
               KARYON <span className="text-lime-400">GUIDES</span>
             </h2>
             <p className="mt-3 max-w-2xl text-zinc-400">
-              All our Instagram guides in one place, in English —{" "}
+              Guides are written step-by-step in English, so anyone can follow them. Videos abhi Hinglish channel @karyonailabs pe hain — English channel pe videos dheere-dheere aa rahe hain, isliye har guide ka English video abhi nahi hoga. All guides:{" "}
               <a href="https://guides.karyonailabs.org" className="font-semibold text-lime-300 underline underline-offset-4">
                 guides.karyonailabs.org
               </a>
