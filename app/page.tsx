@@ -177,7 +177,7 @@ export default function Home() {
               KARYON <span className="text-lime-400">GUIDES</span>
             </h2>
             <p className="mt-3 max-w-2xl text-zinc-400">
-              All our Instagram guides in one place, in English —{" "}
+              All our guides in one place, in English —{" "}
               <a href="https://guides.karyonailabs.org" className="font-semibold text-lime-300 underline underline-offset-4">
                 guides.karyonailabs.org
               </a>
