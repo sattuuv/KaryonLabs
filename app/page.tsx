@@ -40,6 +40,7 @@ function Header() {
   const [open, setOpen] = useState(false);
   const links = [
     ["Ventures", "#ventures"],
+    ["Forge", "https://forge.karyonailabs.org"],
     ["About", "#about"],
   ] as const;
   return (
@@ -191,6 +192,7 @@ export default function Home() {
               <li><a className="text-zinc-400 hover:text-white" href="https://clipvaultclippings.com" target="_blank" rel="noreferrer">ClipVault</a></li>
               <li><a className="text-zinc-400 hover:text-white" href="https://newgen.page" target="_blank" rel="noreferrer">Newgen Esports</a></li>
               <li><a className="text-zinc-400 hover:text-white" href="https://www.instagram.com/karyonailabs/" target="_blank" rel="noreferrer">Karyon AI Labs Reviews</a></li>
+              <li><a className="text-zinc-400 hover:text-white" href="https://forge.karyonailabs.org" target="_blank" rel="noreferrer">Karyon Forge — Apps &amp; Bots</a></li>
             </ul>
           </nav>
           <nav aria-label="Connect">
