@@ -4,10 +4,7 @@ const nextConfig = {
   trailingSlash: true,
   images: {
     unoptimized: true
-  },
-  basePath: '/KaryonLabs',
-  assetPrefix: '/KaryonLabs/',
-  distDir: 'out'
+  }
 }
 
 module.exports = nextConfig
