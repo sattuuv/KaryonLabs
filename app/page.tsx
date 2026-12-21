@@ -10,6 +10,8 @@ const ventures = [
     desc: "Clipping platform for creators and clippers — campaigns, view tracking and payouts in one place.",
     url: "https://clipvaultclippings.com",
     cta: "Visit ClipVault",
+    secondaryUrl: null,
+    secondaryCta: null,
   },
   {
     name: "Newgen Esports",
@@ -18,6 +20,8 @@ const ventures = [
     desc: "Free Fire esports — custom matches, streams and community play under the Newgen banner.",
     url: "https://newgen.page",
     cta: "Visit Newgen",
+    secondaryUrl: null,
+    secondaryCta: null,
   },
   {
     name: "Karyon AI Labs Reviews",
@@ -26,6 +30,8 @@ const ventures = [
     desc: "Our Instagram review venture — honest reviews of free AI & dev tools that replace paid bills, with step-by-step guides under Reviews.",
     url: "https://www.instagram.com/karyonailabs/",
     cta: "Watch the reviews",
+    secondaryUrl: "https://guides.karyonailabs.org",
+    secondaryCta: "Read the guides",
   },
 ];
 
@@ -100,6 +106,16 @@ function Card({ v }: { v: (typeof ventures)[number] }) {
       >
         {v.cta} ↗
       </a>
+      {v.secondaryUrl && v.secondaryCta && (
+        <a
+          href={v.secondaryUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-3 rounded border border-lime-400/40 px-4 py-3 text-center font-mono text-sm font-bold text-lime-300 transition-colors hover:bg-lime-400 hover:text-black"
+        >
+          {v.secondaryCta} ↗
+        </a>
+      )}
     </article>
   );
 }
