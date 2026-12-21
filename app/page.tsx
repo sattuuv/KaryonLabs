@@ -31,18 +31,11 @@ const ventures = [
 
 const guides = [
   {
-    name: "Guides — Hinglish",
-    lang: "INDIAN · HINGLISH",
-    desc: "Har reel ki poori guide — free-tier limit, ₹0 replacement aur setup steps, Hinglish mein.",
-    url: "https://guides.karyonailabs.org/hinglish",
-    cta: "Hinglish guides kholo",
-  },
-  {
-    name: "Guides — Global",
-    lang: "GLOBAL · ENGLISH",
-    desc: "The same guides in English for a global audience — free-tier limits and $0 replacements, step by step.",
-    url: "https://guides.karyonailabs.org/global",
-    cta: "Open English guides",
+    name: "Karyon Guides",
+    lang: "ENGLISH · ALL GUIDES",
+    desc: "Every guide in one place — free-tier limits, $0 replacements and step-by-step setup, all in English.",
+    url: "https://guides.karyonailabs.org",
+    cta: "Open the guides",
   },
 ];
 
@@ -184,13 +177,12 @@ export default function Home() {
               KARYON <span className="text-lime-400">GUIDES</span>
             </h2>
             <p className="mt-3 max-w-2xl text-zinc-400">
-              Instagram reels ki poori guides ab ek jagah —{" "}
+              All our Instagram guides in one place, in English —{" "}
               <a href="https://guides.karyonailabs.org" className="font-semibold text-lime-300 underline underline-offset-4">
                 guides.karyonailabs.org
               </a>
-              . Apni language chuno:
             </p>
-            <div className="mt-10 grid gap-5 md:grid-cols-2">
+            <div className="mt-10 grid gap-5 md:max-w-xl">
               {guides.map((g) => (
                 <article key={g.name} className="flex flex-col rounded-xl border border-white/10 bg-black p-6 transition-colors hover:border-lime-400/60">
                   <p className="mb-4 font-mono text-[11px] font-bold tracking-widest text-lime-400">{g.lang}</p>
