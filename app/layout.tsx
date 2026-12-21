@@ -6,9 +6,9 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Karyon AI Labs — ClipVault, Newgen Esports & Free AI Guides",
+  title: "Karyon AI Labs — ClipVault, Newgen Esports & Reviews",
   description:
-    "One umbrella, independent ventures: ClipVault clipping platform, Newgen Esports, and Karyon AI Labs guides replacing paid AI & cloud bills with free open-source tools.",
+    "Karyon AI Labs is the top umbrella over ClipVault, Newgen Esports, and Karyon AI Labs Reviews — Instagram reviews of free AI & dev tools.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
