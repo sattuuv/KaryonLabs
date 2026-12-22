@@ -36,7 +36,7 @@ const ventures = [
   {
     name: "Karyon Forge",
     tag: "APPS & BOTS",
-    status: "NEW",
+    status: "LIVE",
     desc: "Our apps & bots showcase — Discord bots, counters, moderation tools and web apps built under Karyon AI Labs, all in one forge.",
     url: "https://forge.karyonailabs.org",
     cta: "Explore the Forge",
