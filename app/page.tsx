@@ -43,6 +43,16 @@ const ventures = [
     secondaryUrl: null,
     secondaryCta: null,
   },
+  {
+    name: "MLBB Counter",
+    tag: "GAMING TOOL",
+    status: "LIVE",
+    desc: "Mobile Legends counter-pick and draft simulator with a daily-updated hero database, hero photos and AI-assisted recommendations.",
+    url: "https://mlbb.karyonailabs.org",
+    cta: "Open MLBB Counter",
+    secondaryUrl: null,
+    secondaryCta: null,
+  },
 ];
 
 
