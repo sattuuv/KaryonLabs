@@ -53,6 +53,16 @@ const ventures = [
     secondaryUrl: null,
     secondaryCta: null,
   },
+  {
+    name: "Karyon Canvas",
+    tag: "DESIGN TOOL",
+    status: "LIVE",
+    desc: "Free, open-source design editor in your browser — 26 templates, AI background remover, Magic Resize and watermark-free export. No account, no Pro plan.",
+    url: "https://canvas.karyonailabs.org",
+    cta: "Open Karyon Canvas",
+    secondaryUrl: null,
+    secondaryCta: null,
+  },
 ];
 
 
