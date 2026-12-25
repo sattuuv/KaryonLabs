@@ -124,6 +124,16 @@ const ventures = [
     secondaryCta: null,
   },
   {
+    name: "Karyon Photo",
+    tag: "PHOTO TOOL",
+    status: "LIVE",
+    desc: "Free photo converter, resizer & merger — PNG/JPG/WebP/AVIF, pixel & KB resize, batch ZIP, collage merger. No upload.",
+    url: "https://photo.karyonailabs.org",
+    cta: "Open Karyon Photo",
+    secondaryUrl: null,
+    secondaryCta: null,
+  },
+  {
     name: "Karyon Resume",
     tag: "RESUME BUILDER",
     status: "LIVE",
